@@ -1,0 +1,3 @@
+Welcome to the emeraldfacility wiki! This is a fork from an original romhack I built several years ago and lost the accounts to. With luck, and enough pare time, I will hopefully be able to finish Emerald Facility. This romhack is intended to be battle-forward, with minimal grind and maximum team building capabilities. There are no wild battles, instead a fully randomized and level-matching set of wild pokemon will be available with a 100% catch rate in a custom Safari Zone. 
+
+AI was ABSOLUTELY used in the creation of this romhack, and is responsible for nearly all of the coding work post v.1.8.4. All hack concepts, scenes, dialogue, character design, art changes, and maps are my own. 
